@@ -198,23 +198,23 @@ B. <!-- was 6 -->death certificate of Frederik Heins. Death certificate witnesse
 
 C. <!-- was 7 -->Family Fact Sheet and Hand-Drawn Chart  
 
-1. Pieter b. 17742  
-2. Neeltje b. 1775 (twin?)2  
-3. Margrita b. 1775 (twin?)2  
-4. Aaltje b. 10 Jan 17761  
-5. Margrita, b.29 Jun 17771  
-6. Neeltje b. 2 Aug 17781  
-7. Neeltje b. 16 Jan 17801  
-8. Pieter b. 17 Mar 1782 (twin)1  
-9. Neeltje b. 17 Mar 1782 (twin)1  
-10. Margrita b. 9 Jan 1785 (survived childhood)1  
-11. [Willem Wijnant](../heijns/#willem) b. 19 Mar 1786 (survived childhood)1  
-12. Neeltje b. 17 Jun 17871  
-13. Pietertje b. 24 Aug. 17881  
-14. Pieter b. 6 Dec. 17891  
-15. Pietertje b. 9 Oct 17911  
-16. Frederik b. 17 May 1795.1  
-17. Maria b. 1796.2  
+1. Pieter b. 1774<sup>2</sup>  
+2. Neeltje b. 1775 (twin?)<sup>2</sup>  
+3. Margrita b. 1775 (twin?)<sup>2</sup>  
+4. Aaltje b. 10 Jan 1776<sup>1</sup>  
+5. Margrita, b.29 Jun 1777<sup>1</sup>  
+6. Neeltje b. 2 Aug 1778<sup>1</sup>  
+7. Neeltje b. 16 Jan 1780<sup>1</sup>  
+8. Pieter b. 17 Mar 1782 (twin)<sup>1</sup>  
+9. Neeltje b. 17 Mar 1782 (twin)<sup>1</sup>  
+10. Margrita b. 9 Jan 1785 (survived childhood)<sup>1</sup>  
+11. [Willem Wijnant](../heijns/#willem) b. 19 Mar 1786 (survived childhood)<sup>1</sup>  
+12. Neeltje b. 17 Jun 1787<sup>1</sup>  
+13. Pietertje b. 24 Aug. 1788<sup>1</sup>  
+14. Pieter b. 6 Dec. 1789<sup>1</sup>  
+15. Pietertje b. 9 Oct 1791<sup>1</sup>  
+16. Frederik b. 17 May 1795<sup>1</sup>  
+17. Maria b. 1796.<sup>2</sup>  
 
 The family had quite a few infant deaths, quite common in those days. According to family fact sheet:  
 - the first three Neeltjes died  

@@ -17,7 +17,7 @@ Anne Hains and her father Johan Hajn provide the origin of the Heins name that l
 
 <div class="caption" style="float:right; margin:0 0 30px 30px; max-width:330px">
 <a href="img/farm/willem-and-elisabeth.jpg"><img src="img/farm/willem-and-elisabeth.jpg" style="width:100%"></a><br>
-<a href="http://web.familytrees.net/info/81730">Willem Heijns</a> (b. 1853, d. 1936) and his daughter Elisabeth Heijns (b. 1889, d. 1921). Elisabeth was married to Adrian Ramp.
+<a href="../heijns/matthijs/#willem1853">Willem Heijns</a> (b. 1853, d. 1936) and his daughter Elisabeth Heijns (b. 1889, d. 1921). Elisabeth was married to Adrian Ramp.
 </div>
 
 The following research extends a photocopy of the hand-drawn genealogy chart sent from Leen Ramp, of Boskoop, Netherlands to his cousin William Heyns in Grand Rapids, Michigan. The chart spans from 1701 to 1968 and contains about 200 relatives with drawings (tracings) of about 35 male family members. There is one female member - Johanna (Heijns) Vander Wilk (d. Aug 21, 1971) - who either created or added on to the chart. (The hand-drawn chart may incorrectly state that Anna Buelter was Peter's brother Johan's widow.)  
